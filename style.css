@@ -1,0 +1,644 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f9fa;
+  color:#ccabc5a4;
+}
+
+h1, h2, h3, h4, h5:hover{
+  color: white ;
+  text-align: justify;
+  font-weight: bold;
+}
+p {
+  color: #ccabc5a4;
+  font-weight: bold;
+  text-align: justify;
+}
+ .ul li {
+  color:  #ccabc5a4;
+  font-weight: bold;
+  text-align: justify;
+}
+
+
+/*Barra lateral costado izquierdo color negro*/
+.sidebar-left-custom {
+  width: 30px;
+  min-height: 200vh;
+  float: left;
+  background-color: black; /* color inicial */
+  border: 3px solid black;
+  box-shadow:0 4px 10px rgba(0, 0, 0, 0.2); 
+  border-radius: 200%;
+  object-fit: cover;
+
+  /* Animación de entrada desde la izquierda */
+  transform: translateX(-40px);
+  animation: slideBarLeft 1.2s ease-out forwards;
+  transition: background-color 0.4s ease; /* transición suave */
+}
+
+/* Altura para ocupar toda la página */
+.sidebar-left {
+  min-height: 350vh;
+}
+
+/* Animación clave */
+@keyframes slideBarLeft {
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Cambio de color al pasar el mouse */
+.sidebar-left-custom:hover {
+  background-color: #d16bbba4; /* morado */
+}
+
+
+.perfil-img {   
+  width: 250px;
+  height: 250px;
+  border-radius: 200%;
+  object-fit: cover;
+  border: 3px solid rgb(206, 46, 206);
+  box-shadow:0 4px 10px rgba(0, 0, 0, 0.2)
+}
+.header-img {   
+  width: 250px;
+  height: 250px;
+  border-radius: 200%;
+  object-fit: cover;
+  border: 10px solid #cc29a9a4;
+  box-shadow:0 4px 10px rgba(0, 0, 0, 0.2)
+}
+
+
+.header-img:hover {
+  transform: rotateY(180deg);
+}
+.final-img {   
+  width: 100px;
+  height: 100px;
+  border-radius: 200%;
+  object-fit: cover;
+  border: 3px solid black;
+  box-shadow:0 4px 10px rgba(0, 0, 0, 0.2)
+}
+.final-img:hover {
+  transform: rotateY(160deg);
+}
+hr:hover {  /*linea divisora de secciones*/
+  border: 4px solid #030303a4;
+  height: 4px;
+  background: #ac3091a4;
+  border-radius: 10%;
+  box-shadow: 0 5px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Barra de navegación horizontal */
+.nav-horizontal ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0; /* separación respecto al texto */
+  display: flex;
+  justify-content: center;
+  gap: 15px; /* espacio entre botones */
+}
+
+.nav-horizontal li {
+  margin: 0;
+}
+
+.nav-horizontal a {
+  display: inline-block;
+  padding: 10px 18px;
+  background-color: #cc29a9a4; /* color del botón */
+  color: #fff;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.nav-horizontal a:hover {
+  background-color: violet; /* hover naranja */
+  transform: scale(1.05);
+}
+ /* ---icobos de los títulos----*/
+.herramienta-card {
+  position: relative;
+  display: inline-block;
+}
+
+.herramienta-card .icon-overlay {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: #cc29a9a4;
+  color: #fff;
+  padding: 5px;
+  border-radius: 50%;
+  font-size: 14px;
+}
+
+h2 i, h4 i {
+  margin-right: .10rem;
+  color:#cc29a9a4;     /* tu Morado */
+  vertical-align: middle;
+}
+
+/*----Contenedores de secciones----*/
+.contenedor-sobreMi{
+   background: WHITE;
+   background-color: #000;
+  padding: 25px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 2px solid #cc29a9a4;
+}
+.contenedor-misionVision{
+   background: WHITE;
+   background-color: #000;
+  padding: 25px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 2px solid #cc29a9a4;
+}
+.contenedor-proyectos{
+   background: WHITE;
+   background-color: #000;
+  padding: 25px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 2px solid #cc29a9a4;
+}
+.contenedor-video{
+   background: WHITE;
+   background-color: #000;
+  padding: 25px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 2px solid #cc29a9a4;
+}
+.contenedor-video-player{
+   background: WHITE;
+   background-color: #ccabc5a4;
+  padding: 25px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 5px solid #cc29a9a4;
+}
+.contenedor-logo{
+   background: WHITE;
+   background-color: white;
+  padding: 25px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 5px solid #cc29a9a4;
+}
+.contenedor-header{
+   background: white;
+   background-color: black;
+  padding: 25px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 2px solid #cc29a9a4;
+}
+.contenedor-experienciaL{
+   background: white;
+   background-color: black;
+  padding: 25px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 2px solid #cc29a9a4;
+}
+ .contenedor-herramientas{
+   background: white;
+   background-color: black;
+  padding: 25px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 2px solid #cc29a9a4;
+}
+  .contenedor-formacion{
+   background: white;
+   background-color: black;
+  padding: 25px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 2px solid #cc29a9a4;
+
+}
+.contenedor-cursos{
+   background: white;
+   background-color: black;
+  padding: 25px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 2px solid #cc29a9a4;;
+}
+.contenedor-comentarios{
+   background: white;
+   background-color: black;
+  padding: 25px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 2px solid #cc29a9a4;
+}
+.contenedor-footer{
+   background: white;
+   background-color: black;
+  padding: 25px;
+  border-radius: 50px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 2px solid #cc29a9a4;
+}
+
+/* ---FOOTER----*/
+.footer-custom {
+  background-color: #000; /* negro elegante */
+}
+
+.icono-footer {
+  width: 60px;
+  height: auto;
+}
+
+.footer-top {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* espacio entre logo y redes */
+}
+
+.social-icons a {
+  color: #fff;
+  font-size: 40px;
+  margin: 0 8px;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.social-icons a:hover {
+  color: #d16bbba4;; /* efecto hover morado */
+  transform: scale(1.2);
+}
+
+ /*  logo icono give code */
+ .icono-footer {
+  width: 200px;
+  height: 200px;
+  border: 3px solid #d16bbba4; /* borde morado */
+  transition: transform 0.6s ease;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.icono-footer:hover {
+  transform: scale(1.2);
+}
+/*----Estilo de los logos de herramientas-----*/
+.logo-icon {
+  width: 100px;
+  height: 100px;
+  filter: drop-shadow(1px 1px 2px rgba(0,0,0,0.2));
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid black; /* borde morado */
+  opacity: 0; /* ocultos al inicio */
+  transition: transform 0.6s ease;
+}
+
+/* Animación desde la izquierda con giro */
+@keyframes slideFromLeft {
+  0% {
+    transform: translateX(-100px) rotateY(-90deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0) rotateY(0deg);
+    opacity: 1;
+  }
+}
+
+/* Animación desde la derecha con giro */
+@keyframes slideFromRight {
+  0% {
+    transform: translateX(100px) rotateY(90deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0) rotateY(0deg);
+    opacity: 1;
+  }
+}
+
+/* Animación fade logos herramientas */
+.fade-out {
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+.fade-in {
+  opacity: 1;
+  transition: opacity 0.6s ease;
+}
+
+/* Giro completo al pasar el mouse */
+.logo-icon:hover {
+  transform: rotateY(80deg);
+}
+
+/* Animaciones aplicadas alternando */
+.logo-icon:nth-child(odd) {
+  animation: slideFromLeft 0.8s ease forwards;
+}
+
+.logo-icon:nth-child(even) {
+  animation: slideFromRight 0.8s ease forwards;
+}
+
+/* Retraso progresivo para que entren escalonados */
+.logo-icon:nth-child(1) { animation-delay: 0.2s; }
+.logo-icon:nth-child(2) { animation-delay: 0.4s; }
+.logo-icon:nth-child(3) { animation-delay: 0.6s; }
+.logo-icon:nth-child(4) { animation-delay: 0.8s; }
+.logo-icon:nth-child(5) { animation-delay: 1s; }
+.logo-icon:nth-child(6) { animation-delay: 1.2s; }
+.logo-icon:nth-child(7) { animation-delay: 1.4s; }
+.logo-icon:nth-child(8) { animation-delay: 1.6s; }
+.logo-icon:nth-child(9) { animation-delay: 1.8s; }
+.logo-icon:nth-child(10) { animation-delay: 2s; }
+
+/*----------- estilos de los certificados---------------*/
+.certificado-img{
+  width: 100%;
+  max-width: 3500px;
+  height: auto;
+  margin-top: 10px;
+  border: 2px solid #ff6600;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.certificado-card {
+  transition: transform 0.6s ease, opacity 0.6s ease;
+  opacity: 0.8;
+}
+
+.certificado-card:hover {
+  transform: scale(1.03);
+  opacity: 1;
+}
+
+.fade-in {
+  animation: fadeCard 0.8s ease;
+}
+
+@keyframes fadeCard {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+/*----------Sección Video---------*/
+.video-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 50px 0;
+}
+
+/* Oculto por defecto */
+.video-container {
+  opacity: 0;
+  transform: translateY(160px); /* sale desde abajo */
+  transition: all 1s ease-in-out;
+  max-width: 250px;
+  width: 300%;
+  border-radius: 75px;
+  background-color: #ccabc5a4;
+  overflow: hidden;
+  box-shadow: 0 10px 50px rgba(0,0,0,0.2);
+}
+
+/* Clase cuando se hace visible */
+.video-container.visible {
+  opacity: 5;
+  transform: translateY(0);
+}
+
+
+
+/*---- barrar divisora de secciones--------*/
+.hr{
+    height: 15px; 
+    width: 125%;             
+    background-color: #ccabc5a4;
+    border: none;
+    margin: 20px auto;  
+}
+/* -----Contenedor general para formulario y lista ----*/
+.contenedor-form-comentarios {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 20px;
+}
+
+/* Caja para formulario y lista de comentarios */
+.formulario-contacto,
+.lista-comentarios {
+  flex: 1;
+  min-width: 300px;
+  max-width: 500px;
+}
+
+/* Estilo de caja reutilizado */
+.formulario-box,
+.comentarios-box {
+  background: #cc29a9a4;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(146, 139, 139, 0.15);
+  border: 2px solid #cc29a9a4;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  min-height: 200px;
+}
+
+/* Estilo de comentarios individuales */
+.comentario {
+  background-color: black;
+  border-left: 5px solid #cc29a9a4;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+/* ---Animaciones ---*/
+.fade-right {
+  opacity: 0;
+  transform: translateX(50px);
+  animation: slideInRight 1s ease forwards;
+}
+
+.fade-left {
+  opacity: 0;
+  transform: translateX(-50px);
+  animation: slideInLeft 1s ease forwards;
+}
+
+@keyframes slideInRight {
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInLeft {
+  to { opacity: 1; transform: translateX(0); }
+}
+/* ----Contenedor del formulario ----*/
+.formulario-box {
+  background: #cc29a9a4;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 2px solid #d16bbba4;
+}
+
+/* Grupos de elementos del formulario */
+.form-grupo {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Etiquetas */
+.form-grupo label {
+  font-weight: bold;
+  color: #7F72E6;
+  margin-bottom: 5px;
+}
+
+/* Campos de texto y textarea */
+.form-grupo input,
+.form-grupo textarea {
+  padding: 10px;
+  border: 1px solid #ccabc5a4;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+/* Efecto al enfocar */
+.form-grupo input:focus,
+.form-grupo textarea:focus {
+  border-color: #ff6600;
+  box-shadow: 0 0 8px rgba(255,102,0,0.4);
+}
+
+/* Botón enviar */
+#btn-entregar {
+  background: #ccabc5a4;
+  color: #000;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover del botón */
+#btn-entregar:hover {
+  background: #e77ce283;
+  color: white;
+  transform: scale(1.05);
+}
+
+
+
+/*-----------Imagenes  final-------------------*/
+.imagen-final img{
+    padding-top: 45px;
+    height: auto;
+    display: block;
+    width: 350px;
+    /* width: 300px; */
+}
+
+@keyframes slideIn {
+    0% {
+      opacity: 0;
+      transform: translateX(50px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+}
+  
+.animar {
+    animation: slideIn 1s ease forwards;
+}  
+
+@media (max-width: 768px) {
+    .formulario-contacto {
+     flex-direction: column; 
+      justify-content: center;
+      align-items: center;
+      padding: 40px;
+      gap: 10px;
+    }
+    .imagen-final img{
+        padding-top: 2px;
+    }
+}  
